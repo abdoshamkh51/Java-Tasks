@@ -4,11 +4,9 @@ public class Main {
 
         int a = sc.nextInt();
         int b = sc.nextInt();
-        int k = sc.nextInt();
 
-        Game game = new Game(a, b, k);
+        Adder adder = new Adder(a, b);
 
-        System.out.println(game.getWinner());
-
+        System.out.println(adder.addWithoutCarry());
     }
 }

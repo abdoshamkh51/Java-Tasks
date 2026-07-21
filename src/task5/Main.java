@@ -1,16 +1,15 @@
-package task1;
-
-import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-
         long a = sc.nextLong();
-        char op = sc.next().charAt(0);
         long b = sc.nextLong();
+        long c = sc.nextLong();
+        long d = sc.nextLong();
 
-        Calculater calc = new Calculater(a, op, b);
-        System.out.println(calc.calculate());
+        Puzzle puzzle = new Puzzle(a, b, c, d);
+
+        System.out.println(puzzle.canSolve() ? "YES" : "NO");
+
     }
 }
